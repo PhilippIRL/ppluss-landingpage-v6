@@ -1,5 +1,5 @@
 allowBuilds:
-  cypress: true
+  cypress: false
   sharp: false
   unrs-resolver: false
 onlyBuiltDependencies:
