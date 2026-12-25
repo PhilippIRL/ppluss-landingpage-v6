@@ -25,6 +25,8 @@ const NextConfig = {
     compiler: {
         styledComponents: true,
     },
+    agentRules: false,
+    experimental: { agentUpgrade: false },
 }
 
 export default NextConfig

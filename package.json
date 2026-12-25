@@ -11,26 +11,32 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "framer-motion": "^14.9.0",
-    "next": "^16.4.4",
+    "framer-motion": "^15.0.3",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^9.39.4",
-    "@next/eslint-plugin-next": "^16.4.4",
-    "@types/node": "^24.13.2",
-    "@types/react": "^19.3.0",
+    "@eslint/js": "^10.0.1",
+    "@next/eslint-plugin-next": "^16.5.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/styled-components": "^5.1.36",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.72.1",
-    "cypress": "^15.17.0",
-    "eslint": "^9.39.4",
-    "eslint-config-next": "^16.4.4",
-    "typescript": "^7.0.2",
-    "typescript-eslint": "^8.72.1"
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "cypress": "^16.7.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
   },
-  "packageManager": "pnpm@12.16.1+sha512.091d1dee7927575661b25dab3c2ae31cafc1c54d6b71ed6a6600cf0c1cb10434a447eae14015f1b23e2e6bedeed79df94a932e2164d2832280dce3fb32f656d1"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.15.1",
+      "onFail": "download"
+    }
+  }
 }

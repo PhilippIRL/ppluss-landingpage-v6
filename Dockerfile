@@ -1,7 +1,6 @@
-FROM node:24-alpine
-WORKDIR /app
+FROM ghcr.io/pnpm/pnpm:12-alpine
 
-RUN corepack enable
+WORKDIR /app
 
 COPY ./package.json .
 COPY ./pnpm-lock.yaml .
