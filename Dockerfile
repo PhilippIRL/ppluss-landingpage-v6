@@ -1,5 +1,8 @@
 FROM ghcr.io/pnpm/pnpm:12-alpine
 
+# workaround for broken base image
+RUN apk add libatomic
+
 WORKDIR /app
 
 COPY ./package.json .
